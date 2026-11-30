@@ -1,5 +1,12 @@
 # Mon journal de veille
 
+## 30/11/2026 — Titre court du sujet
+
+- **Source** : [Cross Site Scripting Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) — cheatsheetseries.owasp.org
+- **Ce que j'ai appris** : afficher toute donnée avec textContent (« safe sinks ») ; ne jamais mettre une donnée extérieure dans innerHTML ; valider les saisies.
+- **Pourquoi c'est utile pour un développeur web** :  
+- **Ce que je vais faire ou vérifier** : 
+
 ## 20/11/2026 — 
 
 - **Source** : [github.com](https://github.com/tc39/notes/blob/HEAD/meetings/2023-01/jan-30.md#change-array-by-copy) — github 
