@@ -1,5 +1,12 @@
 # Mon journal de veille
 
+## 04/12/2026 — les favoris et les traceurs 
+
+- **Source** : [Cookies et traceurs : que dit la loi ?](https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi) — cnil.fr
+- **Ce que j'ai appris** : les lignes directrices de 2020 (délibération n° 2020-091, point 13) citent explicitement « le “local storage” mis en œuvre au sein du standard HTML 5 » parmi les technologies visées par l’article 82 : le localStorage est bien un traceur au sens de la CNIL (CNIL, s. d.-b). Dispense : l’article 5 exempte les opérations « strictement nécessaires à la fourniture d’un service de communication en ligne à la demande expresse des utilisateurs » (point 46), et cite « notamment » les traceurs de personnalisation de l’interface « lorsqu’une telle personnalisation constitue un élément intrinsèque et attendu du service » (point 49). Les favoris ne sont pas cités nommément : les rattacher à ces exemptions (enregistrés à la demande de l’utilisateur, pour lui seul, sans autre finalité) reste une interprétation, à présenter comme telle. La recommandation du même jour (délibération n° 2020-092, point 49) conseille d’informer quand même les utilisateurs de ces traceurs exemptés, par exemple dans la politique de confidentialité (CNIL, s. d.-c) : lien direct avec les mentions légales de la semaine 10. Veille reprise de l’ancienne semaine 9 ; adresses des quatre sources contrôlées le 19/11/2026 (elles répondent), phrase de l’OWASP relue le même jour. Les deux délibérations de la CNIL (PDF) ont été relues le 19/11/2026 : délibération n° 2020-091, point 13 (le « local storage » cité mot pour mot), article 5 (titré « Articles 5 – Sur les traceurs exemptés de consentement » dans le PDF), point 46 (citation exacte) et point 49 (citation exacte, la liste est introduite par « notamment ») ; délibération n° 2020-092, point 49 (l’article 82 n’impose pas d’informer, mais la Commission le recommande, par exemple dans la politique de confidentialité). Chaque point cité est conforme : rien n’a été retiré..
+- **Pourquoi c'est utile pour un développeur web** : 
+- **Ce que je vais faire ou vérifier** : 
+
 ## 30/11/2026 — Titre court du sujet
 
 - **Source** : [Cross Site Scripting Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) — cheatsheetseries.owasp.org
