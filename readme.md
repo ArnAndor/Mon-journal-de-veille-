@@ -1,5 +1,12 @@
 # Mon journal de veille
 
+## 11/12/2026 — Une page en HTTPS qui appelle une API
+
+- **Source** : [Mixed content](https://kevinbdx35.github.io/dwwm-2026-2027/semaines/s10-qualite-seo-rgpd/vendredi-matin.html) — MDN
+- **Ce que j'ai appris** : "Mixed content" désigne les pages web chargées de manière sécurisée qui récupèrent des ressources avec HTTP ou un autre protocole non sécurisé. 
+- **Pourquoi c'est utile pour un développeur web** : 
+- **Ce que je vais faire ou vérifier** : 
+
 ## 04/12/2026 — les favoris et les traceurs 
 
 - **Source** : [Cookies et traceurs : que dit la loi ?](https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi) — cnil.fr
