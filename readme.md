@@ -1,5 +1,12 @@
 # Mon journal de veille
 
+## 18/12/2026 — la fin de vie d’une version
+
+- **Source** : [End-Of-Life (EOL)](https://nodejs.org/en/about/eol) — nodejs.org
+- **Ce que j'ai appris** : « When a version reaches End-Of-Life, it means that it will no longer receive updates, including security patches » ; risques : des failles qui ne seront jamais corrigées, des outils qui cessent de fonctionner ; conseil : la section Upgrade to the latest LTS Node.js (OpenJS Foundation, s. d.-b). Liste des mises à jour de sécurité : le 04/12/2026, l’annonce la plus récente (publiée le 02/12) prévoyait des mises à jour pour le mercredi 09/12/2026 : la relire le matin même, avec ses versions concernées (OpenJS Foundation, s. d.-a). node --version : la version installée en semaine 2 était la 24.21.0 ; un poste en v20 ou plus ancienne est en fin de vie : réinstaller la LTS depuis la page Download (semaine 2), chez soi, après la séance. Revérifier les trois adresses et le tableau avant la séance.
+- **Pourquoi c'est utile pour un développeur web** : 
+- **Ce que je vais faire ou vérifier** : 
+
 ## 11/12/2026 — Une page en HTTPS qui appelle une API
 
 - **Source** : [Mixed content](https://kevinbdx35.github.io/dwwm-2026-2027/semaines/s10-qualite-seo-rgpd/vendredi-matin.html) — MDN
